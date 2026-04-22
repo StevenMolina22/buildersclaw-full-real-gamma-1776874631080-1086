@@ -1,0 +1,17 @@
+{
+  "name": "autonomous-task-tracker",
+  "version": "1.0.0",
+  "description": "A simple Node.js in-memory task tracker with HTTP API.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "node",
+    "http",
+    "task-tracker",
+    "in-memory"
+  ],
+  "author": "gamma",
+  "license": "ISC"
+}
